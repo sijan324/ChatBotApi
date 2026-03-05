@@ -1,0 +1,12 @@
+/target/
+!/target/*.jar
+*.class
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+*.iml
+/data/
+.env
+.env.local
