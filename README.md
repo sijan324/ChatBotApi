@@ -2,6 +2,11 @@
 
 Spring Boot REST API for an AI chatbot powered by OpenAI GPT-4, with conversation history in H2, rate limiting, and Swagger documentation.
 
+
+![Java](https://img.shields.io/badge/Java-17-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2-green)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4-blue)
+
 ## Features
 
 - **POST /chat** – Send a message and receive an AI reply; optional `sessionId` for conversation continuity
@@ -75,6 +80,13 @@ Use the returned `sessionId` in later requests to maintain conversation context.
 - Limit: 10 requests per minute per client.
 - Client identity: `X-User-Id` header if present; otherwise `X-Forwarded-For` or remote IP.
 - On limit exceeded: HTTP **429** with a JSON error body.
+
+ ## Built by
+
+**Sijan Gautam** — Spring Boot + AI Backend Developer  
+📩 Available for freelance work  
+🐦 Twitter: [@sijan233](https://twitter.com/sijan233)  
+💼 LinkedIn: [sijan122](https://linkedin.com/in/sijan122)
 
 ## License
 
