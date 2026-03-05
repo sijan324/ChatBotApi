@@ -22,7 +22,7 @@ Spring Boot REST API for an AI chatbot powered by OpenAI GPT-4, with conversatio
 
 Set your OpenAI API key:
 
-- **Environment:** `OPENAI_API_KEY=sk-...`
+- **Environment:** `OPENAI_API_KEY=sk-.`
 - **application.yml:** `spring.ai.openai.api-key` (avoid committing secrets)
 
 Optional:
